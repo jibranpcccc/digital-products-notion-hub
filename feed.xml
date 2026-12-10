@@ -4,10 +4,17 @@
     <title>Digital Products &amp; Notion Template Hub</title>
     <link>https://digital-products-notion-hub.vercel.app/</link>
     <description>Verified community directory and updates.</description>
-    <lastBuildDate>Wed, 09 Dec 2026 06:59:56 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:15:28 GMT</lastBuildDate>
     <atom:link href="https://digital-products-notion-hub.vercel.app/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub"/>
-                                                                                                                                                                                                                                                                                            <item>
+                                                                                                                                                                                                                                                                                                <item>
+      <title>📅 Today's Fresh Pick: r/programming International (Reddit)</title>
+      <link>https://www.reddit.com/r/programming/</link>
+      <guid isPermaLink="false">https://digital-products-notion-hub.vercel.app/#digital-products-notion-template-hub-reddit-17-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 07:15:28 GMT</pubDate>
+      <description>Newly verified community added to Digital Products &amp; Notion Template Hub: Major international hub for computer programming discussions, industry insights, and software development trends.</description>
+    </item>
+<item>
       <title>📅 Today's Fresh Pick: Python Developers Telegram Channel (Telegram)</title>
       <link>https://t.me/python_scripts</link>
       <guid isPermaLink="false">https://digital-products-notion-hub.vercel.app/#digital-products-notion-template-hub-telegram-16-2026-12-09</guid>
@@ -173,13 +180,6 @@
       <link>https://www.reddit.com/r/linux/</link>
       <guid isPermaLink="false">https://digital-products-notion-hub.vercel.app/#digital-products-notion-hub-reddit-20261017-1-2026-11-08</guid>
       <pubDate>Sun, 08 Nov 2026 06:01:10 GMT</pubDate>
-      <description>Newly verified community added to Digital Products &amp; Notion Template Hub: All aspects of the GNU/Linux operating system, kernel developments, desktop environments, and server administration.</description>
-    </item>
-<item>
-      <title>📅 Today's Fresh Pick: r/linux Open Source OS (Reddit)</title>
-      <link>https://www.reddit.com/r/linux/</link>
-      <guid isPermaLink="false">https://digital-products-notion-hub.vercel.app/#digital-products-notion-hub-reddit-20261017-1-2026-11-06</guid>
-      <pubDate>Fri, 06 Nov 2026 06:01:10 GMT</pubDate>
       <description>Newly verified community added to Digital Products &amp; Notion Template Hub: All aspects of the GNU/Linux operating system, kernel developments, desktop environments, and server administration.</description>
     </item>
   </channel>
